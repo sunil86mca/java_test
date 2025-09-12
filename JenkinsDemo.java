@@ -4,7 +4,7 @@ class JenkinsDemo{
   
     System.out.println("My first jenkins...");
 
-      System.out.println("My first jenkins. commot test..");
+      System.out.println("My first jenkins. commit test..");
 
 
 
